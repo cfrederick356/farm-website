@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rubisco Ticker</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #2d5a35; overflow: hidden; }
+
+  .ticker {
+    background: #2d5a35;
+    padding: 14px 0;
+    overflow: hidden;
+    width: 100%;
+  }
+  .ticker-track {
+    display: flex;
+    animation: ticker 25s linear infinite;
+    white-space: nowrap;
+  }
+  .ticker-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+    padding: 0 40px;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    flex-shrink: 0;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .ticker-dot {
+    width: 4px;
+    height: 4px;
+    background: #a8c5ab;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  @keyframes ticker {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="ticker-dot"></span> Dairy-comparable nutrition</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> Zero emissions production</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> Allergen free · No nuts · No soy · No oats</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> Made in Brisbane, Australia</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> Year-round production</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> No farmland required</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> Dairy-comparable nutrition</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> Zero emissions production</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> Allergen free · No nuts · No soy · No oats</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> Made in Brisbane, Australia</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> Year-round production</span>
+    <span class="ticker-item"><span class="ticker-dot"></span> No farmland required</span>
+  </div>
+</div>
+</body>
+</html>
